@@ -1,0 +1,10 @@
+{
+    "screen_width": 1920,
+    "screen_height": 1080,
+    "image_folder": "sign_images",
+    "data_file": "student_progress.json",
+    "telegram_token": "get telegram token and fill it here",
+    "chat_id": "chart id can be taken from telegram",
+    "tts_rate": 150,
+    "target_image_size": [1280, 720]
+}
